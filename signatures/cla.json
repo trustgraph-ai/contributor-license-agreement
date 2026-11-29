@@ -209,6 +209,12 @@
       "signed_at": "2026-11-28T11:03:45.134Z",
       "pr_number": 1254,
       "repo": "trustgraph-ai/trustgraph"
+    },
+    {
+      "login": "dinsesh-builds",
+      "signed_at": "2026-11-29T11:07:00.193Z",
+      "pr_number": 1260,
+      "repo": "trustgraph-ai/trustgraph"
     }
   ]
 }

@@ -221,6 +221,12 @@
       "signed_at": "2026-12-03T08:22:54.021Z",
       "pr_number": 1283,
       "repo": "trustgraph-ai/trustgraph"
+    },
+    {
+      "login": "sachinnadgouda",
+      "signed_at": "2026-12-03T21:55:25.101Z",
+      "pr_number": 1267,
+      "repo": "trustgraph-ai/trustgraph"
     }
   ]
 }

@@ -215,6 +215,12 @@
       "signed_at": "2026-11-29T11:07:00.193Z",
       "pr_number": 1260,
       "repo": "trustgraph-ai/trustgraph"
+    },
+    {
+      "login": "Miaoutch",
+      "signed_at": "2026-12-03T08:22:54.021Z",
+      "pr_number": 1283,
+      "repo": "trustgraph-ai/trustgraph"
     }
   ]
 }

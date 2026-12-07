@@ -227,6 +227,12 @@
       "signed_at": "2026-12-03T21:55:25.101Z",
       "pr_number": 1267,
       "repo": "trustgraph-ai/trustgraph"
+    },
+    {
+      "login": "nikolai-vysotskyi",
+      "signed_at": "2026-12-07T08:25:49.694Z",
+      "pr_number": 1287,
+      "repo": "trustgraph-ai/trustgraph"
     }
   ]
 }

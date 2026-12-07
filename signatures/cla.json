@@ -233,6 +233,12 @@
       "signed_at": "2026-12-07T08:25:49.694Z",
       "pr_number": 1287,
       "repo": "trustgraph-ai/trustgraph"
+    },
+    {
+      "login": "loka0001",
+      "signed_at": "2026-12-04T19:36:04.827Z",
+      "pr_number": 1291,
+      "repo": "trustgraph-ai/trustgraph"
     }
   ]
 }

@@ -239,6 +239,12 @@
       "signed_at": "2026-12-04T19:36:04.827Z",
       "pr_number": 1291,
       "repo": "trustgraph-ai/trustgraph"
+    },
+    {
+      "login": "hassan883",
+      "signed_at": "2026-12-08T10:57:58.070Z",
+      "pr_number": 1302,
+      "repo": "trustgraph-ai/trustgraph"
     }
   ]
 }

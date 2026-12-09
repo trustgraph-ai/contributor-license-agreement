@@ -245,6 +245,12 @@
       "signed_at": "2026-12-08T10:57:58.070Z",
       "pr_number": 1302,
       "repo": "trustgraph-ai/trustgraph"
+    },
+    {
+      "login": "meat-daemon-404",
+      "signed_at": "2026-12-09T06:42:08.489Z",
+      "pr_number": 1225,
+      "repo": "trustgraph-ai/trustgraph"
     }
   ]
 }

@@ -251,6 +251,12 @@
       "signed_at": "2026-12-09T06:42:08.489Z",
       "pr_number": 1225,
       "repo": "trustgraph-ai/trustgraph"
+    },
+    {
+      "login": "ameya-amg",
+      "signed_at": "2026-12-10T13:53:54.730Z",
+      "pr_number": 1311,
+      "repo": "trustgraph-ai/trustgraph"
     }
   ]
 }

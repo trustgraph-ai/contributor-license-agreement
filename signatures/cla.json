@@ -257,6 +257,12 @@
       "signed_at": "2026-12-10T13:53:54.730Z",
       "pr_number": 1311,
       "repo": "trustgraph-ai/trustgraph"
+    },
+    {
+      "login": "MEGH06",
+      "signed_at": "2026-12-14T11:40:58.329Z",
+      "pr_number": 1324,
+      "repo": "trustgraph-ai/trustgraph"
     }
   ]
 }

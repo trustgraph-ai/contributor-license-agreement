@@ -263,6 +263,12 @@
       "signed_at": "2026-12-14T11:40:58.329Z",
       "pr_number": 1324,
       "repo": "trustgraph-ai/trustgraph"
+    },
+    {
+      "login": "RobinALG87",
+      "signed_at": "2026-12-14T21:28:25.575Z",
+      "pr_number": 1332,
+      "repo": "trustgraph-ai/trustgraph"
     }
   ]
 }

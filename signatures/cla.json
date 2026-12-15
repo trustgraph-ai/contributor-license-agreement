@@ -275,6 +275,12 @@
       "signed_at": "2026-12-15T14:11:34.862Z",
       "pr_number": 1336,
       "repo": "trustgraph-ai/trustgraph"
+    },
+    {
+      "login": "ketan-2905",
+      "signed_at": "2026-12-15T19:44:44.387Z",
+      "pr_number": 1344,
+      "repo": "trustgraph-ai/trustgraph"
     }
   ]
 }

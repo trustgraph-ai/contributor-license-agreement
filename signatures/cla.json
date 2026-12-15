@@ -269,6 +269,12 @@
       "signed_at": "2026-12-14T21:28:25.575Z",
       "pr_number": 1332,
       "repo": "trustgraph-ai/trustgraph"
+    },
+    {
+      "login": "Amala-Bharadwaj",
+      "signed_at": "2026-12-15T14:11:34.862Z",
+      "pr_number": 1336,
+      "repo": "trustgraph-ai/trustgraph"
     }
   ]
 }

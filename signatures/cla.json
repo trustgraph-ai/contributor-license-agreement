@@ -281,6 +281,12 @@
       "signed_at": "2026-12-15T19:44:44.387Z",
       "pr_number": 1344,
       "repo": "trustgraph-ai/trustgraph"
+    },
+    {
+      "login": "hey-aspen",
+      "signed_at": "2026-12-19T07:34:31.418Z",
+      "pr_number": 1418,
+      "repo": "trustgraph-ai/trustgraph"
     }
   ]
 }

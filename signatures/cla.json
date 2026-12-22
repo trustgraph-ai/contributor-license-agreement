@@ -305,6 +305,12 @@
       "signed_at": "2026-12-22T04:36:21.185Z",
       "pr_number": 1437,
       "repo": "trustgraph-ai/trustgraph"
+    },
+    {
+      "login": "therajchhetri",
+      "signed_at": "2026-12-22T15:38:21.993Z",
+      "pr_number": 1443,
+      "repo": "trustgraph-ai/trustgraph"
     }
   ]
 }

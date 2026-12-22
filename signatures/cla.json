@@ -299,6 +299,12 @@
       "signed_at": "2026-12-22T01:53:38.971Z",
       "pr_number": 1436,
       "repo": "trustgraph-ai/trustgraph"
+    },
+    {
+      "login": "jeevanparajuli856",
+      "signed_at": "2026-12-22T04:36:21.185Z",
+      "pr_number": 1437,
+      "repo": "trustgraph-ai/trustgraph"
     }
   ]
 }

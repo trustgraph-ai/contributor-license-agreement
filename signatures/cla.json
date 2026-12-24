@@ -311,6 +311,12 @@
       "signed_at": "2026-12-22T15:38:21.993Z",
       "pr_number": 1443,
       "repo": "trustgraph-ai/trustgraph"
+    },
+    {
+      "login": "etolip",
+      "signed_at": "2026-12-24T11:53:19.764Z",
+      "pr_number": 1465,
+      "repo": "trustgraph-ai/trustgraph"
     }
   ]
 }

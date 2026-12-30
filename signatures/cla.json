@@ -329,6 +329,12 @@
       "signed_at": "2026-12-28T14:02:44.087Z",
       "pr_number": 1477,
       "repo": "trustgraph-ai/trustgraph"
+    },
+    {
+      "login": "Bharath5252",
+      "signed_at": "2026-12-30T07:20:48.927Z",
+      "pr_number": 1479,
+      "repo": "trustgraph-ai/trustgraph"
     }
   ]
 }

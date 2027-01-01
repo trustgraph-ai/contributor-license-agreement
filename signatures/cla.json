@@ -335,6 +335,12 @@
       "signed_at": "2026-12-30T07:20:48.927Z",
       "pr_number": 1479,
       "repo": "trustgraph-ai/trustgraph"
+    },
+    {
+      "login": "uzair187C",
+      "signed_at": "2027-01-01T05:17:38.657Z",
+      "pr_number": 1504,
+      "repo": "trustgraph-ai/trustgraph"
     }
   ]
 }

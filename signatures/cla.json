@@ -341,6 +341,12 @@
       "signed_at": "2027-01-01T05:17:38.657Z",
       "pr_number": 1504,
       "repo": "trustgraph-ai/trustgraph"
+    },
+    {
+      "login": "siddhu-uta",
+      "signed_at": "2027-01-01T18:35:47.321Z",
+      "pr_number": 1515,
+      "repo": "trustgraph-ai/trustgraph"
     }
   ]
 }
